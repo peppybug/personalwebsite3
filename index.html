@@ -14,9 +14,9 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/images/history/indiamen.jpg" as="image">
   <link rel="stylesheet" href="css/fonts.css?v=1">
-  <link rel="stylesheet" href="css/history.css?v=3">
+  <link rel="stylesheet" href="css/history.css?v=4">
   <script>document.documentElement.classList.add('js');</script>
-  <script type="module" src="js/history.js?v=3"></script>
+  <script type="module" src="js/history.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#story">Skip to content</a>
@@ -36,7 +36,7 @@
 
         <!-- 1 · the fleet -->
         <article class="scene s1" aria-labelledby="s1-title">
-          <figure class="s1__art"><img src="assets/images/history/indiamen.jpg" alt="East Indiamen off a Coast: a large Dutch sailing ship with the tricolour flag, surrounded by smaller ships, with people on the beach in front" width="2400" height="1216" fetchpriority="high"></figure>
+          <figure class="cover"><img src="assets/images/history/indiamen.jpg" alt="East Indiamen off a Coast: a large Dutch sailing ship with the tricolour flag, surrounded by smaller ships, with people on the beach in front" width="2400" height="1216" fetchpriority="high"></figure>
           <div class="s1__copy">
             <h1 class="s1__title" id="s1-title"><span>Olivier B.</span> <span>Janssen</span></h1>
             <p class="s1__line">I make things come to life.</p>
@@ -46,9 +46,9 @@
 
         <!-- 2 · teaching Dutch -->
         <article class="scene s2" aria-labelledby="s2-title">
-          <figure class="frame s2__frame"><img src="assets/images/history/coen.jpg" alt="Portrait of Jan Pieterszoon Coen with a white ruff collar and an embroidered doublet" width="1049" height="1125" loading="lazy" decoding="async"></figure>
+          <figure class="frame s2__frame"><img src="assets/images/history/coen.jpg" alt="Portrait of Jan Pieterszoon Coen with a white ruff collar and an embroidered doublet" width="1049" height="1125" decoding="async"></figure>
           <div class="s2__copy">
-            <h2 class="s2__title" id="s2-title">Teaching AI <em>Dutch.</em></h2>
+            <h2 class="title" id="s2-title">Teaching AI <em>Dutch.</em></h2>
             <p class="lede">I work on Grok Bot at SpaceXAI, where I help train Grok in Dutch.</p>
             <dl class="meta">
               <div><dt>Company</dt><dd>SpaceXAI</dd></div>
@@ -58,14 +58,12 @@
           </div>
         </article>
 
-        <!-- 3 · film, TV and games -->
+        <!-- 3 · games, on the ice -->
         <article class="scene s3" aria-labelledby="s3-title">
-          <figure class="s3__art"><img src="assets/images/history/willem.jpg" alt="Portrait of King Willem I in a red ermine-lined robe, standing beside the crown on a cushion" width="960" height="1417" loading="lazy" decoding="async"></figure>
-          <div class="s3__copy">
-            <h2 class="s3__title" id="s3-title">On set and <em>in&nbsp;game.</em></h2>
-            <ul class="credits">
-              <li><b><cite>House of the Dragon</cite></b><span>Production Assistant</span></li>
-              <li><b><cite>Obsession</cite> (2025)</b><span>Production Assistant</span></li>
+          <figure class="cover s3__art"><img src="assets/images/history/skaters.jpg" alt="Winter Landscape with Ice Skaters: a frozen river crowded with skaters, sledges and people playing on the ice beside a town" width="2400" height="1391" decoding="async"></figure>
+          <div class="panel panel--light s3__copy">
+            <h2 class="title" id="s3-title">Testing <em>games.</em></h2>
+            <ul class="rows">
               <li><b>Keywords Studios</b><span>Game Tester</span></li>
               <li><b>Discord</b><span>Game Tester</span></li>
               <li><b>Medal.tv</b><span>Community QA Tester</span></li>
@@ -73,12 +71,51 @@
           </div>
         </article>
 
-        <!-- 4 · travel -->
+        <!-- 4 · on set -->
         <article class="scene s4" aria-labelledby="s4-title">
+          <figure class="cover s4__art"><img src="assets/images/history/nightwatch.jpg" alt="The Night Watch: a militia company stepping out of the dark, led by a captain in black with a red sash and his lieutenant in gold" width="2400" height="1992" decoding="async"></figure>
+          <div class="panel s4__copy">
+            <h2 class="title" id="s4-title">On <em>set.</em></h2>
+            <ul class="rows">
+              <li><b><cite>House of the Dragon</cite></b><span>Production Assistant</span></li>
+              <li><b><cite>Obsession</cite> (2025)</b><span>Production Assistant</span></li>
+            </ul>
+            <a class="panel__link" href="https://www.imdb.com/name/nm19054108/?ref_=nmbio_ov_bk" target="_blank" rel="noopener">Full credits on IMDb<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </article>
+
+        <!-- 5 · research -->
+        <article class="scene s5" aria-labelledby="s5-title">
+          <figure class="s5__art"><img src="assets/images/history/milkmaid.jpg" alt="The Milkmaid: a woman in a yellow bodice and blue apron carefully pouring milk into a bowl by a window" width="1700" height="1893" decoding="async"></figure>
+          <div class="s5__copy">
+            <h2 class="title" id="s5-title">Can free products win a <em>market?</em></h2>
+            <p class="lede">To what extent is offering free products an effective strategy for tech companies to gain market share?</p>
+            <dl class="meta meta--stack">
+              <div><dt>Interviews</dt><dd>Relations Manager, Meta · Principal Growth Manager, Google · Professor Shane Greenstein, Harvard Business School</dd></div>
+              <div><dt>Result</dt><dd>Economics, Sint Vitus College, 2026 · Graded 10/10</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- 6 · things I've built -->
+        <article class="scene s6" aria-labelledby="s6-title">
+          <figure class="s6__art"><img src="assets/images/history/willem.jpg" alt="Portrait of King Willem I in a red ermine-lined robe, standing beside the crown on a cushion" width="960" height="1417" decoding="async"></figure>
+          <div class="panel s6__copy">
+            <h2 class="title" id="s6-title">Things I’ve <em>built.</em></h2>
+            <ul class="works">
+              <li><a href="https://hasitbeenbreached.com" target="_blank" rel="noopener"><span class="frame frame--sm"><img src="assets/images/history/swan.jpg" alt="" width="1000" height="832" loading="lazy" decoding="async"></span><span><b>Has it been Breached?</b><span>Check a company’s breach history before you share your data.</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://killedbydiscord.com" target="_blank" rel="noopener"><span class="frame frame--sm"><img src="assets/images/history/gibraltar.jpg" alt="" width="1000" height="718" loading="lazy" decoding="async"></span><span><b>Killed by Discord</b><span>A graveyard of the features Discord retired.</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://peppybug.github.io/historycheck/" target="_blank" rel="noopener"><span class="frame frame--sm"><img src="assets/images/history/windmill.jpg" alt="" width="1000" height="848" loading="lazy" decoding="async"></span><span><b>Historycheck</b><span>See what caused an event and what it led to.</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 7 · travel -->
+        <article class="scene s7" aria-labelledby="s7-title">
           <svg class="stars" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"></svg>
-          <figure class="frame s4__frame"><img src="assets/images/history/cape.jpg" alt="A Dutch East Indiaman under full sail off the Cape of Good Hope, with Table Mountain behind" width="492" height="329" loading="lazy" decoding="async"></figure>
-          <div class="s4__copy">
-            <h2 class="s4__title" id="s4-title">Fourteen countries <em>and&nbsp;counting.</em></h2>
+          <figure class="frame s7__frame"><img src="assets/images/history/cape.jpg" alt="A Dutch East Indiaman under full sail off the Cape of Good Hope, with Table Mountain behind" width="492" height="329" decoding="async"></figure>
+          <div class="s7__copy">
+            <h2 class="title" id="s7-title">Fourteen countries <em>and&nbsp;counting.</em></h2>
             <p class="lede">The United States, the Netherlands, the United Kingdom, Germany, France, Italy, Switzerland, Austria, Luxembourg, Portugal, Denmark, Norway, Sweden and Finland.</p>
           </div>
         </article>
@@ -86,14 +123,18 @@
       </div>
     </section>
 
+    <!-- closing -->
     <section class="end" aria-labelledby="end-title">
-      <h2 class="end__title" id="end-title">The rest of the voyage.</h2>
-      <ul class="end__links">
-        <li><a class="pill pill--dark" href="https://peppybug.github.io/personal-website2/">See my portfolio</a></li>
-        <li><a class="pill" href="https://www.linkedin.com/in/olivierbjanssen/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
-        <li><a class="pill" href="https://www.imdb.com/name/nm19054108/?ref_=nmbio_ov_bk" target="_blank" rel="noopener">IMDb<span class="sr-only"> (opens in a new tab)</span></a></li>
-      </ul>
-      <p class="credit">Paintings: <cite>East Indiamen off a Coast</cite>, Rijksmuseum; portraits of Jan Pieterszoon Coen and King Willem I; a Dutch East Indiaman off the Cape of Good Hope.</p>
+      <figure class="frame end__frame"><img src="assets/images/history/drinker.jpg" alt="The Merry Drinker: a cheerful man in a black hat raising his hand in greeting, a glass in his other hand" width="1300" height="1556" loading="lazy" decoding="async"></figure>
+      <div class="end__copy">
+        <h2 class="end__title" id="end-title">Say <em>hallo.</em></h2>
+        <ul class="end__links">
+          <li><a class="pill pill--dark" href="https://www.linkedin.com/in/olivierbjanssen/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li><a class="pill" href="https://www.imdb.com/name/nm19054108/?ref_=nmbio_ov_bk" target="_blank" rel="noopener">IMDb<span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li><a class="pill" href="https://peppybug.github.io/personal-website2/">My portfolio</a></li>
+        </ul>
+      </div>
+      <p class="credit">Paintings, Rijksmuseum: <cite>East Indiamen off a Coast</cite>; Hendrick Avercamp, <cite>Winter Landscape with Ice Skaters</cite>; Rembrandt, <cite>The Night Watch</cite>; Johannes Vermeer, <cite>The Milkmaid</cite>; Jan Asselijn, <cite>The Threatened Swan</cite>; <cite>Battle of Gibraltar in 1607</cite>; Jacob van Ruisdael, <cite>The Windmill at Wijk bij Duurstede</cite>; Frans Hals, <cite>The Merry Drinker</cite>. Also portraits of Jan Pieterszoon Coen and King Willem I, and a Dutch East Indiaman off the Cape of Good Hope.</p>
     </section>
   </main>
 </body>
